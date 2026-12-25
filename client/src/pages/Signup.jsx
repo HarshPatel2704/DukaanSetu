@@ -408,7 +408,7 @@ const Signup = ({ handleLogin }) => {
                       </svg>
                     </span>
                     <input 
-                      type="text" 
+                      type="password" 
                       name="secretCode" 
                       className="ds-input" 
                       placeholder="Enter your access code" 
