@@ -85,7 +85,7 @@ const EditProduct = () => {
     try {
       const token = localStorage.getItem('token');
       if (!token) { showMsg('Session expired. Please login again.', 'error'); setSaving(false); return; }
-      await axios.put(`http://dukaansetu-backend.onrender.com/api/products/${id}`, formData, {
+      await axios.put(`https://dukaansetu-backend.onrender.com/api/products/${id}`, formData, {
         headers: { Authorization: `Bearer ${token}` }
       });
       showMsg('Product updated successfully! Redirecting…', 'success');
